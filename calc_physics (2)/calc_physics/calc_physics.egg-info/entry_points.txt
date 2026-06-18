@@ -1,0 +1,2 @@
+[calc_engine.plugins]
+calc_physics = calc_physics

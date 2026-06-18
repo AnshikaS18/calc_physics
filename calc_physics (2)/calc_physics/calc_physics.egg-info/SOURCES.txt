@@ -1,0 +1,10 @@
+README.md
+pyproject.toml
+calc_physics/__init__.py
+calc_physics/calculations.py
+calc_physics/plugin.py
+calc_physics.egg-info/PKG-INFO
+calc_physics.egg-info/SOURCES.txt
+calc_physics.egg-info/dependency_links.txt
+calc_physics.egg-info/entry_points.txt
+calc_physics.egg-info/top_level.txt

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calc-physics"
+version = "1.0.0"
+description = "Physics calculations plugin package"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.entry-points."calc_engine.plugins"]
+calc_physics = "calc_physics"
